@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.svg" width="100%" alt="Darshan Bagul — AI Engineer, Backend Developer, Cybersecurity" />
+<img src="./banner.svg" width="100%" alt="Darshan Bagul — B.Tech CSE Student" />
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2400&pause=850&color=E8C39E&center=true&vCenter=true&width=820&lines=I+build+AI+that+solves+real+problems;I+ship+backend+systems+that+scale+with+ideas;I+think+like+a+builder%2C+secure+like+a+hacker;Smart+India+Hackathon+2026+%E2%80%94+Team+Runtime+Rebels" alt="Typing intro" /></a>
 
@@ -22,7 +22,7 @@
 
 ```yaml
 name: Darshan Bagul
-role: AI Engineer in the making
+role: B.Tech CSE Student
 education: B.Tech CSE (2024–2028), Pimpri Chinchwad University, Pune
 focus: [AI/ML, Backend Engineering, Cybersecurity, DSA]
 currently_building: AI Resume Analyzer with Gemini API
