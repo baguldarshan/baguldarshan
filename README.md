@@ -2,91 +2,192 @@
 
 <img src="./banner.svg" width="100%" alt="Darshan Bagul — AI Engineer, Backend Developer, Cybersecurity" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=E8C39E&center=true&vCenter=true&width=760&lines=Building+AI-powered+products+that+solve+real+problems;Backend+systems+%7C+Intelligent+tools+%7C+Secure+software;Smart+India+Hackathon+2026+%E2%80%94+Team+Runtime+Rebels" alt="Typing intro" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2400&pause=850&color=E8C39E&center=true&vCenter=true&width=820&lines=I+build+AI+that+solves+real+problems;I+ship+backend+systems+that+scale+with+ideas;I+think+like+a+builder%2C+secure+like+a+hacker;Smart+India+Hackathon+2026+%E2%80%94+Team+Runtime+Rebels" alt="Typing intro" /></a>
 
 <p>
-  <a href="https://bagul-darshan.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-bagul--darshan.vercel.app-6B2737?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/baguldarshan"><img src="https://img.shields.io/badge/LinkedIn-baguldarshan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:baguldarshan111@gmail.com"><img src="https://img.shields.io/badge/Email-baguldarshan111%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=baguldarshan&label=Profile%20views&color=6B2737&style=for-the-badge" alt="Profile views" />
+  <a href="https://bagul-darshan.vercel.app/"><img src="https://img.shields.io/badge/🌐_Portfolio-Live-6B2737?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/baguldarshan"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:baguldarshan111@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=baguldarshan&label=Profile+views&color=6B2737&style=for-the-badge" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/baguldarshan?label=Followers&style=for-the-badge&color=6B2737&logo=github" alt="GitHub followers" />
 </p>
 
+**🏆 SIH 2026 Selected &nbsp;·&nbsp; 🥇 2× First Prize &nbsp;·&nbsp; 📜 25 Coursera Certificates &nbsp;·&nbsp; 🐧 5 Red Hat Badges &nbsp;·&nbsp; 💻 400 Problems Solved**
+
 </div>
 
-## 👋 About Me
+---
 
-I'm **Darshan Bagul**, a B.Tech Computer Science student (2024–2028) at **Pimpri Chinchwad University, Pune**, building towards a career as an **AI Engineer**. I build AI applications, backend systems, and security-focused tools, and I learn by shipping real projects.
+## 🧑‍💻 `$ whoami`
 
-- 🎯 Focus areas: **AI/ML, backend engineering, cybersecurity, and DSA**
-- 📚 **25 Coursera certificates** and **5 Red Hat badges**, including Google Cybersecurity and Red Hat Python (AD141)
-- 🌍 Long-term goal: research internships, then postgraduate study abroad
+```yaml
+name: Darshan Bagul
+role: AI Engineer in the making
+education: B.Tech CSE (2024–2028), Pimpri Chinchwad University, Pune
+focus: [AI/ML, Backend Engineering, Cybersecurity, DSA]
+currently_building: AI Resume Analyzer with Gemini API
+currently_learning: [Machine Learning, System Design, Advanced DSA]
+goal_2026: AI / Backend research internship
+long_term: Postgraduate study abroad, Germany preferred
+fun_fact: My portfolio has a 3D puppy named Scowlby who follows your cursor
+```
 
-## 🚀 Currently Working On
+I don't just study concepts, I **ship them**. Every project below started as a real problem, became a working system, and taught me something a classroom couldn't.
 
-| Focus | Description |
+## ⚡ What I Build
+
+<table>
+<tr>
+<td width="33%" align="center">
+
+### 🤖 AI Products
+Intelligent tools powered by modern AI APIs, with deterministic logic where accuracy matters.
+
+`Gemini API` `Prompt Design` `ATS Systems`
+
+</td>
+<td width="33%" align="center">
+
+### ⚙️ Backend Systems
+Fast, secure APIs and offline-first architectures that keep working when the network doesn't.
+
+`FastAPI` `Flask` `MongoDB` `REST`
+
+</td>
+<td width="33%" align="center">
+
+### 🛡️ Secure Software
+Security-first thinking in every build, from phishing detection to locked-down dashboards.
+
+`Cybersecurity` `Linux` `Heuristics`
+
+</td>
+</tr>
+</table>
+
+## 🚀 Featured Work
+
+### 🔍 [PhishLens](https://github.com/baguldarshan/Phishlens) &nbsp;·&nbsp; [Live Demo](https://phishlens-chi.vercel.app/)
+> A rule-based phishing URL detector that scores any URL from **0 to 100** and explains exactly which indicators triggered the risk. No black box, every decision is traceable.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Vercel](https://img.shields.io/badge/Deployed-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+### 📄 AI Resume Analyzer
+> Upload a resume and a job description, get **JD match score, deterministic ATS checks, matched and missing skills, priority fixes, and rewritten bullet points**. The Gemini API key never touches the browser, it lives in a secure serverless backend.
+
+![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Serverless](https://img.shields.io/badge/Serverless-Backend-6B2737?style=flat-square)
+
+### 🌾 FieldMesh &nbsp;·&nbsp; Smart India Hackathon 2026
+> An **offline-first intelligent form validator** with predictive trust scoring, on-device AI/ML, and peer-to-peer mesh synchronization, built for places where the internet can't be trusted. Selected to represent PCU at SIH 2026 with team **Runtime Rebels**.
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
+
+### 🗺️ [Network Topology Simulator](https://github.com/baguldarshan/Network-Topology-Simulator) &nbsp;&nbsp;|&nbsp;&nbsp; 🎨 [Portfolio](https://bagul-darshan.vercel.app/)
+> An interactive network topology visualizer in Python. And my portfolio: React + Vite with a 3D companion, private admin dashboard, live visitor analytics, and instant Telegram contact alerts.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+
+## 🧰 Arsenal
+
+<div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=python,cpp,c,java,js&perline=5" alt="Languages" />
+
+**Frontend & Backend**
+
+<img src="https://skillicons.dev/icons?i=react,vite,html,css,flask,fastapi,mongodb&perline=7" alt="Frontend and backend" />
+
+**Tools & Platforms**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,vercel,anaconda&perline=6" alt="Tools" />
+
+</div>
+
+| Domain | Strength |
 |---|---|
-| **AI Resume Analyzer** | Improving my AI-powered resume analyzer with JD matching, deterministic ATS checks, skill-gap detection, and bullet rewrites, powered by the Gemini API with a secure serverless backend. |
-| **Internship Preparation** | Preparing for AI, ML, Python, and backend internships with project-based learning, DSA practice, and competitive programming. |
-| **Portfolio & Analytics** | Maintaining my portfolio with an interactive 3D companion, a private admin dashboard, live visitor analytics, and instant Telegram contact alerts. |
+| 🤖 AI / ML | Gemini API integration, AI applications, ML fundamentals, intelligent systems |
+| ⚙️ Backend | FastAPI, Flask, REST APIs, MongoDB, serverless architecture |
+| 🛡️ Cybersecurity | Google Cybersecurity certified, phishing detection, Linux, Red Hat administration |
+| 🧩 Problem Solving | DSA, OOP, DBMS, competitive programming across LeetCode, CodeChef, and HackerRank |
 
-## 🌟 Featured Projects
+## 🏆 Proof, Not Promises
 
-| Project | Description | Tech Stack | Link |
-|---|---|---|---|
-| **PhishLens** | Rule-based phishing URL detector with a 0–100 risk score and explainable security indicators. | Python, Flask, JavaScript | [Live](https://phishlens-chi.vercel.app/) · [Repo](https://github.com/baguldarshan/Phishlens) |
-| **AI Resume Analyzer** | AI resume analysis with job-description matching, ATS checks, matched and missing skills, and priority fixes. | Gemini API, JavaScript, Serverless | [Portfolio](https://bagul-darshan.vercel.app/) |
-| **FieldMesh** | Offline-first intelligent form validator with predictive trust scoring, on-device AI/ML, and P2P mesh synchronization, built for Smart India Hackathon. | FastAPI, Kotlin, Jetpack Compose | [Portfolio](https://bagul-darshan.vercel.app/) |
-| **Network Topology Simulator** | Interactive simulator and visualizer for building and exploring network topologies. | Python, Tkinter | [Repo](https://github.com/baguldarshan/Network-Topology-Simulator) |
-| **Portfolio Website** | Personal portfolio with an interactive 3D companion, admin dashboard, visitor analytics, and contact alerts. | React, Vite, Supabase, Vercel | [Live](https://bagul-darshan.vercel.app/) |
+<div align="center">
 
-## 🛠️ Tech Stack & Tools
+<img src="https://gitshine.com/trophy?username=baguldarshan&theme=radical&no-frame=true&no-bg=true&margin-w=12&column=7" alt="GitHub trophies" />
 
-| Languages | Frontend | Backend & Database | AI & Security | Tools |
-|---|---|---|---|---|
-| ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black) | ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white) | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white) | ![Gemini API](https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white) ![Cybersecurity](https://img.shields.io/badge/Cybersecurity-6B2737?style=for-the-badge&logo=hackthebox&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) |
+</div>
 
-## 🏆 Achievements
-
-- 🥇 **1st Prize — Vibeinity Coding Contest 2025**
-- 🥇 **1st Prize — IoT Project Competition**
+- 🥇 **1st Prize** — Vibeinity Coding Contest 2025
+- 🥇 **1st Prize** — IoT Project Competition
 - 🇮🇳 **Smart India Hackathon 2026** — selected team **Runtime Rebels**, representing PCU
 - 🔐 **Google Cybersecurity Professional Certificate** — Coursera, 2026
-- 🐧 **Red Hat** — Python Programming AD141, System Administration I & II, OpenShift, Linux Fundamentals
+- 🐧 **Red Hat** — Python AD141 · System Administration I & II · OpenShift · Linux Fundamentals
 - 👁️ **IBM** — Computer Vision and Image Processing Essentials, 2026
+- 📚 **25 Coursera certificates** across AI, operating systems, cybersecurity, and development
 
-## 💻 Coding Profiles
+## 🛤️ The Journey So Far
+
+| Year | Milestone |
+|---|---|
+| **2024** | Started B.Tech CSE at PCU, fell in love with building software |
+| **2025** | Won Vibeinity Coding Contest and IoT Project Competition, earned Red Hat Linux badges |
+| **2026** | Google Cybersecurity certified, selected for Smart India Hackathon, shipped PhishLens and AI Resume Analyzer, portfolio with live analytics |
+| **2027** | Target: AI / backend research internship and open-source contributions |
+| **2028** | Graduate, then postgraduate study abroad |
+
+## 💻 Competitive Programming
 
 <div align="center">
 
-<a href="https://leetcode.com/u/baguldarshan111/"><img src="https://img.shields.io/badge/LeetCode-83%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-<a href="https://www.codechef.com/users/baguldarshan"><img src="https://img.shields.io/badge/CodeChef-1%20Star-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
-<a href="https://www.hackerrank.com/profile/baguldarshan111"><img src="https://img.shields.io/badge/HackerRank-Profile-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank" /></a>
-<a href="https://codolio.com/profile/baguldarshan"><img src="https://img.shields.io/badge/Codolio-400%20Solved-6B2737?style=for-the-badge" alt="Codolio" /></a>
-<a href="https://www.credly.com/users/baguldarshan"><img src="https://img.shields.io/badge/Credly-8%20Badges-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly" /></a>
+<a href="https://leetcode.com/u/baguldarshan111/"><img src="https://leetcard.jacoblin.cool/baguldarshan111?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" /></a>
+
+<br />
+
+<a href="https://www.codechef.com/users/baguldarshan"><img src="https://img.shields.io/badge/CodeChef-1_Star_·_269_Solved-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
+<a href="https://www.hackerrank.com/profile/baguldarshan111"><img src="https://img.shields.io/badge/HackerRank-Python_3_Star-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank" /></a>
+<a href="https://codolio.com/profile/baguldarshan"><img src="https://img.shields.io/badge/Codolio-400_Solved-6B2737?style=for-the-badge" alt="Codolio" /></a>
+<a href="https://www.credly.com/users/baguldarshan"><img src="https://img.shields.io/badge/Credly-8_Badges-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly" /></a>
 
 </div>
 
-## 📊 GitHub Stats
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=baguldarshan&show_icons=true&count_private=true&bg_color=0d1117&title_color=e8c39e&icon_color=c94f6d&text_color=ffffff&border_color=6B2737" height="165" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=baguldarshan&layout=compact&bg_color=0d1117&title_color=e8c39e&text_color=ffffff&border_color=6B2737" height="165" alt="Top languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=baguldarshan&theme=github_dark" width="100%" alt="Profile summary" />
 
-<img src="https://streak-stats.demolab.com?user=baguldarshan&background=0d1117&ring=c94f6d&fire=e8c39e&currStreakLabel=e8c39e&sideLabels=ffffff&dates=9e9e9e&border=6B2737" alt="GitHub streak" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=baguldarshan&theme=github_dark" height="200" alt="Repos per language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=baguldarshan&theme=github_dark" height="200" alt="Most commit language" />
+
+<img src="https://streak-stats.demolab.com?user=baguldarshan&background=0d1117&ring=c94f6d&fire=e8c39e&currStreakLabel=e8c39e&sideLabels=ffffff&dates=9e9e9e&border=6B2737" alt="Contribution streak" />
+
+<img src="https://gitshine.com/graph?username=baguldarshan&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity graph" />
+
+### 🐍 Watch the snake eat my contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/baguldarshan/baguldarshan/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/baguldarshan/baguldarshan/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/baguldarshan/baguldarshan/output/github-contribution-grid-snake-dark.svg" width="100%" />
+</picture>
 
 </div>
 
-## 🤝 Connect With Me
+## 🤝 Let's Build Something
 
 <div align="center">
 
-<a href="https://bagul-darshan.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-6B2737?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/baguldarshan"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:baguldarshan111@gmail.com"><img src="https://img.shields.io/badge/Email-Write%20to%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+I'm open to **AI, ML, Python, and backend internships**, hackathon teams, and interesting collaborations.
+
+<a href="https://bagul-darshan.vercel.app/"><img src="https://img.shields.io/badge/🌐_Portfolio-bagul--darshan.vercel.app-6B2737?style=for-the-badge" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/baguldarshan"><img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:baguldarshan111@gmail.com"><img src="https://img.shields.io/badge/Email-baguldarshan111@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 <br /><br />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a63d57,50:6B2737,100:2a0e18&height=110&section=footer&text=Thanks%20for%20visiting!&fontSize=24&fontColor=f3e2c7&fontAlignY=70" width="100%" alt="Thanks for visiting" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c94f6d,50:6B2737,100:160812&height=130&section=footer&text=Thanks%20for%20stopping%20by%20—%20let's%20build%20the%20future&fontSize=22&fontColor=f3e2c7&fontAlignY=72" width="100%" alt="Thanks for stopping by" />
 
 </div>
