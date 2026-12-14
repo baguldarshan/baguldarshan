@@ -67,6 +67,11 @@ Security-first thinking in every build, from phishing detection to locked-down d
 
 ## 🚀 Featured Work
 
+### 🏛️ [MeraHaq AI](https://mera-haq-ai.vercel.app/) &nbsp;·&nbsp; [Live Site](https://mera-haq-ai.vercel.app/)
+> A **supersession-aware government policy platform** with DHRUV, an evidence-first AI assistant that answers only from official sources still in force. It validates each document's place in its amendment lineage, checks every claim against its citation, and **abstains instead of guessing**. Technical Seminar team project, graded **A+**.
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![tRPC](https://img.shields.io/badge/tRPC-2596BE?style=flat-square&logo=trpc&logoColor=white) ![TiDB](https://img.shields.io/badge/TiDB-MySQL-E6022B?style=flat-square) ![Vercel](https://img.shields.io/badge/Deployed-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
 ### 🔍 [PhishLens](https://github.com/baguldarshan/Phishlens) &nbsp;·&nbsp; [Live Demo](https://phishlens-chi.vercel.app/)
 > A rule-based phishing URL detector that scores any URL from **0 to 100** and explains exactly which indicators triggered the risk. No black box, every decision is traceable.
 
