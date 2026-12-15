@@ -2,7 +2,7 @@
 
 <img src="./banner.svg" width="100%" alt="Darshan Bagul — B.Tech CSE Student" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2400&pause=850&color=E8C39E&center=true&vCenter=true&width=820&lines=I+build+AI+that+solves+real+problems;I+ship+backend+systems+that+scale+with+ideas;I+think+like+a+builder%2C+secure+like+a+hacker;Smart+India+Hackathon+2026+%E2%80%94+Team+Runtime+Rebels" alt="Typing intro" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2400&pause=850&color=E8C39E&center=true&vCenter=true&width=820&lines=I+build+AI+that+solves+real+problems;I+ship+backend+systems+that+scale+with+ideas;I+think+like+a+builder%2C+secure+like+a+hacker;Smart+India+Internal+Hackathon+2026+%E2%80%94+College-Level+Selection" alt="Typing intro" /></a>
 
 <p>
   <a href="https://bagul-darshan.vercel.app/"><img src="https://img.shields.io/badge/🌐_Portfolio-Live-6B2737?style=for-the-badge" alt="Portfolio" /></a>
@@ -12,7 +12,7 @@
   <img src="https://img.shields.io/github/followers/baguldarshan?label=Followers&style=for-the-badge&color=6B2737&logo=github" alt="GitHub followers" />
 </p>
 
-**🏆 SIH 2026 Selected &nbsp;·&nbsp; 🥇 2× First Prize &nbsp;·&nbsp; 📜 25 Coursera Certificates &nbsp;·&nbsp; 🐧 5 Red Hat Badges &nbsp;·&nbsp; 💻 400 Problems Solved**
+**🏆 SIH Internal 2026 — College-Level Selected &nbsp;·&nbsp; 🥇 2× First Prize &nbsp;·&nbsp; 📜 25 Coursera Certificates &nbsp;·&nbsp; 🐧 5 Red Hat Badges &nbsp;·&nbsp; 💻 400 Problems Solved**
 
 </div>
 
@@ -51,7 +51,7 @@ Intelligent tools powered by modern AI APIs, with deterministic logic where accu
 ### ⚙️ Backend Systems
 Fast, secure APIs and offline-first architectures that keep working when the network doesn't.
 
-`FastAPI` `Flask` `MongoDB` `REST`
+`FastAPI` `Flask` `SQL` `MongoDB` `REST`
 
 </td>
 <td width="33%" align="center">
@@ -82,8 +82,8 @@ Security-first thinking in every build, from phishing detection to locked-down d
 
 ![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Serverless](https://img.shields.io/badge/Serverless-Backend-6B2737?style=flat-square)
 
-### 🌾 FieldMesh &nbsp;·&nbsp; Smart India Hackathon 2026
-> An **offline-first intelligent form validator** with predictive trust scoring, on-device AI/ML, and peer-to-peer mesh synchronization, built for places where the internet can't be trusted. Selected to represent PCU at SIH 2026 with team **Runtime Rebels**.
+### 🌾 FieldMesh &nbsp;·&nbsp; Smart India Internal Hackathon 2026
+> An **offline-first intelligent form validator** with predictive trust scoring, on-device AI/ML, and peer-to-peer mesh synchronization, built for places where the internet can't be trusted. Selected at college level in the Smart India Internal Hackathon 2026 to represent PCU, with team **Runtime Rebels**.
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
 
@@ -113,7 +113,7 @@ Security-first thinking in every build, from phishing detection to locked-down d
 | Domain | Strength |
 |---|---|
 | 🤖 AI / ML | Gemini API integration, AI applications, ML fundamentals, intelligent systems |
-| ⚙️ Backend | FastAPI, Flask, REST APIs, MongoDB, serverless architecture |
+| ⚙️ Backend | FastAPI, Flask, REST APIs, SQL, MongoDB, serverless architecture |
 | 🛡️ Cybersecurity | Google Cybersecurity certified, phishing detection, Linux, Red Hat administration |
 | 🧩 Problem Solving | DSA, OOP, DBMS, competitive programming across LeetCode, CodeChef, and HackerRank |
 
@@ -127,7 +127,7 @@ Security-first thinking in every build, from phishing detection to locked-down d
 
 - 🥇 **1st Prize** — Vibeinity Coding Contest 2025
 - 🥇 **1st Prize** — IoT Project Competition
-- 🇮🇳 **Smart India Hackathon 2026** — selected team **Runtime Rebels**, representing PCU
+- 🇮🇳 **Smart India Internal Hackathon 2026** — selected at college level, team **Runtime Rebels**, representing PCU
 - 🔐 **Google Cybersecurity Professional Certificate** — Coursera, 2026
 - 🐧 **Red Hat** — Python AD141 · System Administration I & II · OpenShift · Linux Fundamentals
 - 👁️ **IBM** — Computer Vision and Image Processing Essentials, 2026
@@ -139,7 +139,7 @@ Security-first thinking in every build, from phishing detection to locked-down d
 |---|---|
 | **2024** | Started B.Tech CSE at PCU, fell in love with building software |
 | **2025** | Won Vibeinity Coding Contest and IoT Project Competition, earned Red Hat Linux badges |
-| **2026** | Google Cybersecurity certified, selected for Smart India Hackathon, shipped PhishLens and AI Resume Analyzer, portfolio with live analytics |
+| **2026** | Google Cybersecurity certified, selected at college level in Smart India Internal Hackathon, shipped PhishLens and AI Resume Analyzer, portfolio with live analytics |
 | **2027** | Target: AI / backend research internship and open-source contributions |
 | **2028** | Graduate, then postgraduate study abroad |
 
