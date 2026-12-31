@@ -58,9 +58,9 @@ I'm **Darshan Bagul**, a **B.Tech CSE Student** at Pimpri Chinchwad University (
 **Frontend**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind&theme=dark&perline=3" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind&theme=light&perline=3" />
-  <img src="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind&theme=light&perline=3" alt="Frontend"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Ctailwind&theme=dark&perline=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Ctailwind&theme=light&perline=2" />
+  <img src="https://skillicons.dev/icons?i=react%2Ctailwind&theme=light&perline=2" alt="Frontend"/>
 </picture>
 
 **Tools & Platforms**
@@ -77,7 +77,7 @@ I'm **Darshan Bagul**, a **B.Tech CSE Student** at Pimpri Chinchwad University (
 | --- | --- |
 | Languages | Python, JavaScript, C, C++, Java, HTML, CSS, SQL |
 | Backend | FastAPI, Flask, REST APIs, MongoDB, MySQL, Supabase, PostgreSQL |
-| Frontend | React, Next.js, Tailwind CSS |
+| Frontend | React, Tailwind CSS |
 | AI / ML | Gemini API, Prompt Engineering, scikit-learn, pandas |
 | Tools | Git, GitHub, Docker, Linux, Vercel, Postman, VS Code |
 
