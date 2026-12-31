@@ -42,33 +42,33 @@ I'm **Darshan Bagul**, a **B.Tech CSE Student** at Pimpri Chinchwad University (
 **Languages**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,js,c,cpp,java,html,css,mysql&theme=dark&perline=8" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,js,c,cpp,java,html,css,mysql&theme=light&perline=8" />
-  <img src="https://skillicons.dev/icons?i=python,js,c,cpp,java,html,css,mysql&theme=light&perline=8" width="480" alt="Python, JavaScript, C, C++, Java, HTML, CSS, SQL"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cjs%2Cc%2Ccpp%2Cjava%2Chtml%2Ccss%2Cmysql&theme=dark&perline=8" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python%2Cjs%2Cc%2Ccpp%2Cjava%2Chtml%2Ccss%2Cmysql&theme=light&perline=8" />
+  <img src="https://skillicons.dev/icons?i=python%2Cjs%2Cc%2Ccpp%2Cjava%2Chtml%2Ccss%2Cmysql&theme=light&perline=8" alt="Python, JavaScript, C, C++, Java, HTML, CSS, SQL"/>
 </picture>
 
 **Backend & Databases**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi,flask,mongodb,postgres,supabase&theme=dark&perline=5" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=fastapi,flask,mongodb,postgres,supabase&theme=light&perline=5" />
-  <img src="https://skillicons.dev/icons?i=fastapi,flask,mongodb,postgres,supabase&theme=light&perline=5" width="300" alt="Backend"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi%2Cflask%2Cmongodb%2Cpostgres%2Csupabase&theme=dark&perline=5" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=fastapi%2Cflask%2Cmongodb%2Cpostgres%2Csupabase&theme=light&perline=5" />
+  <img src="https://skillicons.dev/icons?i=fastapi%2Cflask%2Cmongodb%2Cpostgres%2Csupabase&theme=light&perline=5" alt="Backend"/>
 </picture>
 
 **Frontend**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark&perline=3" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=light&perline=3" />
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=light&perline=3" width="180" alt="Frontend"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind&theme=dark&perline=3" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind&theme=light&perline=3" />
+  <img src="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind&theme=light&perline=3" alt="Frontend"/>
 </picture>
 
 **Tools & Platforms**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,docker,linux,vercel,postman,vscode&theme=dark&perline=7" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,docker,linux,vercel,postman,vscode&theme=light&perline=7" />
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vercel,postman,vscode&theme=light&perline=7" width="420" alt="Tools"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Cdocker%2Clinux%2Cvercel%2Cpostman%2Cvscode&theme=dark&perline=7" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Cdocker%2Clinux%2Cvercel%2Cpostman%2Cvscode&theme=light&perline=7" />
+  <img src="https://skillicons.dev/icons?i=git%2Cgithub%2Cdocker%2Clinux%2Cvercel%2Cpostman%2Cvscode&theme=light&perline=7" alt="Tools"/>
 </picture>
 
 </div>
