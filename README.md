@@ -1,7 +1,6 @@
 <div align="center">
 
 
-## Hello World, I'm Darshan Bagul
 
 <a href="https://baguldarshan.me">
   <img src="./banner.svg?v=4" width="100%" alt="Darshan Bagul — B.Tech CSE Student" />
