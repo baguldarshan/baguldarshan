@@ -42,10 +42,10 @@ A rule-based phishing URL detector that scores URLs using heuristic checks and a
 
 `Python` `Flask` `REST API`
 
-### [Network Topology Discovery](https://github.com/baguldarshan/Network-Topology-Discovery)
-A tool that discovers and visualizes network topology, with interactive diagrams, device inventory, and exportable reports.
+### [Network Topology Simulator](https://github.com/baguldarshan/Network-Topology-Simulator)
+An interactive network topology simulator and visualizer for exploring how devices connect in a network.
 
-`Python` `Flask` `NetworkX`
+`Python` `Tkinter`
 
 ### Portfolio · [baguldarshan.me](https://baguldarshan.me)
 My personal portfolio website, with project case studies, a live visitor dashboard, and a contact system.
