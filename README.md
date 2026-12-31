@@ -42,33 +42,33 @@ I'm **Darshan Bagul**, a **B.Tech CSE Student** at Pimpri Chinchwad University (
 **Languages**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,js,c,cpp,java,html,css,mysql&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,js,c,cpp,java,html,css,mysql&theme=light" />
-  <img src="https://skillicons.dev/icons?i=python,js,c,cpp,java,html,css,mysql&theme=light" alt="Python, JavaScript, C, C++, Java, HTML, CSS, SQL"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,js,c,cpp,java,html,css,mysql&theme=dark&perline=8" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,js,c,cpp,java,html,css,mysql&theme=light&perline=8" />
+  <img src="https://skillicons.dev/icons?i=python,js,c,cpp,java,html,css,mysql&theme=light&perline=8" width="480" alt="Python, JavaScript, C, C++, Java, HTML, CSS, SQL"/>
 </picture>
 
 **Backend & Databases**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi,flask,mongodb,postgres,supabase&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=fastapi,flask,mongodb,postgres,supabase&theme=light" />
-  <img src="https://skillicons.dev/icons?i=fastapi,flask,mongodb,postgres,supabase&theme=light" alt="Backend"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi,flask,mongodb,postgres,supabase&theme=dark&perline=5" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=fastapi,flask,mongodb,postgres,supabase&theme=light&perline=5" />
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,mongodb,postgres,supabase&theme=light&perline=5" width="300" alt="Backend"/>
 </picture>
 
 **Frontend**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=light" />
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=light" alt="Frontend"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark&perline=3" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=light&perline=3" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=light&perline=3" width="180" alt="Frontend"/>
 </picture>
 
 **Tools & Platforms**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,docker,linux,vercel,postman,vscode&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,docker,linux,vercel,postman,vscode&theme=light" />
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vercel,postman,vscode&theme=light" alt="Tools"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,docker,linux,vercel,postman,vscode&theme=dark&perline=7" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,docker,linux,vercel,postman,vscode&theme=light&perline=7" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vercel,postman,vscode&theme=light&perline=7" width="420" alt="Tools"/>
 </picture>
 
 </div>
@@ -90,7 +90,7 @@ I'm **Darshan Bagul**, a **B.Tech CSE Student** at Pimpri Chinchwad University (
 | **MeraHaq AI** (Team Project) | Government-policy platform helping citizens understand and access public schemes, with multilingual support and AI-powered guidance. Built as a team project for Smart India Hackathon 2026. | Next.js, FastAPI, Gemini API, Supabase | [Live](https://mera-haq-ai.vercel.app/) |
 | **PhishLens** | Rule-based phishing URL detector that scores URLs using heuristic checks and a transparent risk report, with live checks for HTTPS, domain age, and redirects. | Python, Flask, REST API | [Repo](https://github.com/baguldarshan/Phishlens) · [Live](https://phishlens-chi.vercel.app) |
 | **Network Topology Simulator** | Interactive network topology simulator and visualizer for exploring how devices connect in a network. | Python, Tkinter | [Repo](https://github.com/baguldarshan/Network-Topology-Simulator) |
-| **Portfolio** | Personal portfolio website with project case studies, a live visitor dashboard, and a contact system. | Next.js, TypeScript, Tailwind CSS | baguldarshan.me |
+| **Portfolio** | Personal portfolio website with project case studies, a live visitor dashboard, and a contact system. | Next.js, TypeScript, Tailwind CSS | [baguldarshan.me](https://baguldarshan.me) |
 
 ---
 
