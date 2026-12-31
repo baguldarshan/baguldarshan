@@ -42,25 +42,25 @@ I'm **Darshan Bagul**, a **B.Tech CSE Student** at Pimpri Chinchwad University (
 **Languages**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,cpp,java,js,sql&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,cpp,java,js,sql&theme=light" />
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,js,sql&theme=light" alt="Languages"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,js,c,cpp,java,html,css,mysql&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,js,c,cpp,java,html,css,mysql&theme=light" />
+  <img src="https://skillicons.dev/icons?i=python,js,c,cpp,java,html,css,mysql&theme=light" alt="Python, JavaScript, C, C++, Java, HTML, CSS, SQL"/>
 </picture>
 
 **Backend & Databases**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi,flask,mongodb,mysql,postgres,supabase&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=fastapi,flask,mongodb,mysql,postgres,supabase&theme=light" />
-  <img src="https://skillicons.dev/icons?i=fastapi,flask,mongodb,mysql,postgres,supabase&theme=light" alt="Backend"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi,flask,mongodb,postgres,supabase&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=fastapi,flask,mongodb,postgres,supabase&theme=light" />
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,mongodb,postgres,supabase&theme=light" alt="Backend"/>
 </picture>
 
 **Frontend**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&theme=light" />
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&theme=light" alt="Frontend"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=light" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=light" alt="Frontend"/>
 </picture>
 
 **Tools & Platforms**
@@ -75,9 +75,9 @@ I'm **Darshan Bagul**, a **B.Tech CSE Student** at Pimpri Chinchwad University (
 
 | Area | Technologies |
 | --- | --- |
-| Languages | Python, C++, Java, JavaScript, SQL |
+| Languages | Python, JavaScript, C, C++, Java, HTML, CSS, SQL |
 | Backend | FastAPI, Flask, REST APIs, MongoDB, MySQL, Supabase, PostgreSQL |
-| Frontend | React, Next.js, Tailwind CSS, HTML/CSS |
+| Frontend | React, Next.js, Tailwind CSS |
 | AI / ML | Gemini API, Prompt Engineering, scikit-learn, pandas |
 | Tools | Git, GitHub, Docker, Linux, Vercel, Postman, VS Code |
 
