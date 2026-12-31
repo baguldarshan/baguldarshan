@@ -1,24 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="380" viewBox="0 0 1280 380" role="img" aria-label="Darshan Bagul — B.Tech CSE Student">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1f3a">
-        <animate attributeName="stop-color" values="#0b1f3a;#1e3a5f;#0b1f3a" dur="9s" repeatCount="indefinite"/>
+      <stop offset="0" stop-color="#0a0f0d">
+        <animate attributeName="stop-color" values="#0a0f0d;#111827;#0a0f0d" dur="9s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="0.55" stop-color="#1e3a5f">
-        <animate attributeName="stop-color" values="#1e3a5f;#2563eb;#1e3a5f" dur="9s" repeatCount="indefinite"/>
+      <stop offset="0.55" stop-color="#111827">
+        <animate attributeName="stop-color" values="#111827;#1f2937;#111827" dur="9s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="1" stop-color="#2563eb">
-        <animate attributeName="stop-color" values="#2563eb;#60a5fa;#2563eb" dur="9s" repeatCount="indefinite"/>
+      <stop offset="1" stop-color="#064e3b">
+        <animate attributeName="stop-color" values="#064e3b;#065f46;#064e3b" dur="9s" repeatCount="indefinite"/>
       </stop>
     </linearGradient>
     <radialGradient id="glow" cx="0.85" cy="0.1" r="0.6">
-      <stop offset="0" stop-color="#93c5fd" stop-opacity="0.5"/>
-      <stop offset="1" stop-color="#93c5fd" stop-opacity="0"/>
+      <stop offset="0" stop-color="#10b981" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#10b981" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <rect width="1280" height="380" fill="url(#bg)"/>
   <rect width="1280" height="380" fill="url(#glow)"/>
-  <g fill="#dbeafe">
+  <g fill="#6ee7b7">
     <circle cx="120" cy="60" r="3" opacity="0.7"><animate attributeName="cy" values="60;42;60" dur="5s" repeatCount="indefinite"/></circle>
     <circle cx="300" cy="40" r="2.4" opacity="0.5"><animate attributeName="cy" values="40;58;40" dur="6s" repeatCount="indefinite"/></circle>
     <circle cx="560" cy="70" r="3" opacity="0.6"><animate attributeName="cy" values="70;50;70" dur="7s" repeatCount="indefinite"/></circle>
@@ -26,27 +26,27 @@
     <circle cx="980" cy="320" r="3" opacity="0.55"><animate attributeName="cy" values="320;300;320" dur="6.5s" repeatCount="indefinite"/></circle>
     <circle cx="1180" cy="300" r="2.4" opacity="0.6"><animate attributeName="cy" values="300;322;300" dur="5s" repeatCount="indefinite"/></circle>
   </g>
-  <text x="72" y="104" font-family="Verdana, Geneva, sans-serif" font-size="19" font-weight="700" letter-spacing="4" fill="#93c5fd">HELLO, I'M</text>
-  <text x="68" y="182" font-family="Georgia, 'Times New Roman', serif" font-size="82" font-weight="700" fill="#ffffff">Darshan Bagul</text>
-  <rect x="74" y="204" width="150" height="6" rx="3" fill="#60a5fa"/>
-  <text x="72" y="256" font-family="Verdana, Geneva, sans-serif" font-size="28" font-weight="700" fill="#ffffff">B.Tech CSE Student</text>
-  <text x="72" y="300" font-family="Verdana, Geneva, sans-serif" font-size="20" fill="#dbeafe">I turn ideas into intelligent software.</text>
+  <text x="72" y="104" font-family="Verdana, Geneva, sans-serif" font-size="19" font-weight="700" letter-spacing="4" fill="#34d399">HELLO, I'M</text>
+  <text x="68" y="182" font-family="Georgia, 'Times New Roman', serif" font-size="82" font-weight="700" fill="#f9fafb">Darshan Bagul</text>
+  <rect x="74" y="204" width="150" height="6" rx="3" fill="#10b981"/>
+  <text x="72" y="256" font-family="Verdana, Geneva, sans-serif" font-size="28" font-weight="700" fill="#f9fafb">B.Tech CSE Student</text>
+  <text x="72" y="300" font-family="Verdana, Geneva, sans-serif" font-size="20" fill="#d1d5db">I turn ideas into intelligent software.</text>
   <g>
-    <rect x="72" y="322" width="238" height="34" rx="17" fill="#dbeafe" fill-opacity="0.14" stroke="#60a5fa" stroke-opacity="0.6"/>
-    <text x="191" y="345" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="15" font-weight="700" fill="#ffffff">🏆 2× First Prize Winner</text>
-    <rect x="326" y="322" width="196" height="34" rx="17" fill="#dbeafe" fill-opacity="0.14" stroke="#60a5fa" stroke-opacity="0.6"/>
-    <text x="424" y="345" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="15" font-weight="700" fill="#ffffff">🎯 SIH 2026 Selected</text>
+    <rect x="72" y="322" width="238" height="34" rx="17" fill="#10b981" fill-opacity="0.14" stroke="#10b981" stroke-opacity="0.6"/>
+    <text x="191" y="345" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="15" font-weight="700" fill="#f9fafb">🏆 2× First Prize Winner</text>
+    <rect x="326" y="322" width="196" height="34" rx="17" fill="#10b981" fill-opacity="0.14" stroke="#10b981" stroke-opacity="0.6"/>
+    <text x="424" y="345" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="15" font-weight="700" fill="#f9fafb">🎯 SIH 2026 Selected</text>
   </g>
   <g>
-    <rect x="880" y="72" width="330" height="236" rx="16" fill="#0d1117" fill-opacity="0.88" stroke="#60a5fa" stroke-opacity="0.6"/>
+    <rect x="880" y="72" width="330" height="236" rx="16" fill="#0d1117" fill-opacity="0.92" stroke="#10b981" stroke-opacity="0.6"/>
     <circle cx="908" cy="98" r="7" fill="#ff5f57"/>
     <circle cx="932" cy="98" r="7" fill="#febc2e"/>
     <circle cx="956" cy="98" r="7" fill="#28c840"/>
     <text x="984" y="104" font-family="Consolas, monospace" font-size="14" fill="#8b949e">darshan@github: ~</text>
-    <text x="904" y="146" font-family="Consolas, monospace" font-size="17" fill="#7ee787">$ whoami</text>
+    <text x="904" y="146" font-family="Consolas, monospace" font-size="17" fill="#34d399">$ whoami</text>
     <text x="904" y="178" font-family="Consolas, monospace" font-size="17" fill="#e6edf3">B.Tech CSE Student</text>
-    <text x="904" y="214" font-family="Consolas, monospace" font-size="17" fill="#7ee787">$ ./build --ai --backend</text>
-    <text x="904" y="246" font-family="Consolas, monospace" font-size="17" fill="#93c5fd">✓ shipped: PhishLens, FieldMesh</text>
+    <text x="904" y="214" font-family="Consolas, monospace" font-size="17" fill="#34d399">$ ./build --ai --backend</text>
+    <text x="904" y="246" font-family="Consolas, monospace" font-size="17" fill="#6ee7b7">✓ shipped: PhishLens, FieldMesh</text>
     <text x="904" y="278" font-family="Consolas, monospace" font-size="17" fill="#e6edf3">▸ next: research internship</text>
   </g>
 </svg>
