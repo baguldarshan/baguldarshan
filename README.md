@@ -1,10 +1,18 @@
 <div align="center">
 
-<img src="./banner.svg?v=6" width="100%" alt="Darshan Bagul — B.Tech CSE Student" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./banner.svg?v=6" />
+  <img src="./banner.svg?v=6" width="100%" alt="Darshan Bagul — B.Tech CSE Student" />
+</picture>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=111111&center=true&vCenter=true&width=720&lines=B.Tech+CSE+Student+%40+Pimpri+Chinchwad+University;Building+AI-powered+tools+with+Python+%26+FastAPI;Interested+in+Backend%2C+Cybersecurity+%26+AI%2FML;Open+to+Internships+%26+Research+Opportunities" alt="Typing SVG" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=FFFFFF&center=true&vCenter=true&width=720&lines=B.Tech+CSE+Student+%40+Pimpri+Chinchwad+University;Building+AI-powered+tools+with+Python+%26+FastAPI;Interested+in+Backend%2C+Cybersecurity+%26+AI%2FML;Open+to+Internships+%26+Research+Opportunities" />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=111111&center=true&vCenter=true&width=720&lines=B.Tech+CSE+Student+%40+Pimpri+Chinchwad+University;Building+AI-powered+tools+with+Python+%26+FastAPI;Interested+in+Backend%2C+Cybersecurity+%26+AI%2FML;Open+to+Internships+%26+Research+Opportunities" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=111111&center=true&vCenter=true&width=720&lines=B.Tech+CSE+Student+%40+Pimpri+Chinchwad+University;Building+AI-powered+tools+with+Python+%26+FastAPI;Interested+in+Backend%2C+Cybersecurity+%26+AI%2FML;Open+to+Internships+%26+Research+Opportunities" alt="Typing SVG" />
+</picture>
 
 <br/><br/>
 
@@ -33,19 +41,35 @@ I'm **Darshan Bagul**, a **B.Tech CSE Student** at Pimpri Chinchwad University (
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=python,cpp,java,js,sql&theme=light" alt="Languages"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,cpp,java,js,sql&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,cpp,java,js,sql&theme=light" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,java,js,sql&theme=light" alt="Languages"/>
+</picture>
 
 **Backend & Databases**
 
-<img src="https://skillicons.dev/icons?i=fastapi,flask,mongodb,mysql,postgres,supabase&theme=light" alt="Backend"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi,flask,mongodb,mysql,postgres,supabase&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=fastapi,flask,mongodb,mysql,postgres,supabase&theme=light" />
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,mongodb,mysql,postgres,supabase&theme=light" alt="Backend"/>
+</picture>
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&theme=light" alt="Frontend"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&theme=light" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&theme=light" alt="Frontend"/>
+</picture>
 
 **Tools & Platforms**
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vercel,postman,vscode&theme=light" alt="Tools"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,docker,linux,vercel,postman,vscode&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,docker,linux,vercel,postman,vscode&theme=light" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vercel,postman,vscode&theme=light" alt="Tools"/>
+</picture>
 
 </div>
 
@@ -85,16 +109,32 @@ I'm **Darshan Bagul**, a **B.Tech CSE Student** at Pimpri Chinchwad University (
 
 <div align="center">
 
-<img height="165" src="https://github-stats-extended.vercel.app/api?username=baguldarshan&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=ffffff&title_color=111111&icon_color=111111&text_color=374151" alt="GitHub Stats"/>
-<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=baguldarshan&layout=compact&hide_border=true&langs_count=8&bg_color=ffffff&title_color=111111&text_color=374151" alt="Top Languages"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=baguldarshan&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0d1117&title_color=ffffff&icon_color=ffffff&text_color=d1d5db" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=baguldarshan&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=ffffff&title_color=111111&icon_color=111111&text_color=374151" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=baguldarshan&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=ffffff&title_color=111111&icon_color=111111&text_color=374151" alt="GitHub Stats"/>
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=baguldarshan&layout=compact&hide_border=true&langs_count=8&bg_color=0d1117&title_color=ffffff&text_color=d1d5db" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=baguldarshan&layout=compact&hide_border=true&langs_count=8&bg_color=ffffff&title_color=111111&text_color=374151" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=baguldarshan&layout=compact&hide_border=true&langs_count=8&bg_color=ffffff&title_color=111111&text_color=374151" alt="Top Languages"/>
+</picture>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=baguldarshan&hide_border=true&background=FFFFFF&ring=111111&fire=9CA3AF&currStreakLabel=111111&currStreakNum=111111&sideNums=111111&sideLabels=6B7280&dates=6B7280" alt="GitHub Streak"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=baguldarshan&hide_border=true&background=0D1117&ring=FFFFFF&fire=9CA3AF&currStreakLabel=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=9CA3AF&dates=9CA3AF" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=baguldarshan&hide_border=true&background=FFFFFF&ring=111111&fire=9CA3AF&currStreakLabel=111111&currStreakNum=111111&sideNums=111111&sideLabels=6B7280&dates=6B7280" />
+  <img src="https://streak-stats.demolab.com/?user=baguldarshan&hide_border=true&background=FFFFFF&ring=111111&fire=9CA3AF&currStreakLabel=111111&currStreakNum=111111&sideNums=111111&sideLabels=6B7280&dates=6B7280" alt="GitHub Streak"/>
+</picture>
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=baguldarshan&hide_border=true&area=true&bg_color=ffffff&color=111111&line=111111&point=9ca3af&area_color=e5e7eb&title_color=111111" width="100%" alt="Contribution Graph"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=baguldarshan&hide_border=true&area=true&bg_color=0d1117&color=ffffff&line=ffffff&point=9ca3af&area_color=374151&title_color=ffffff" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=baguldarshan&hide_border=true&area=true&bg_color=ffffff&color=111111&line=111111&point=9ca3af&area_color=e5e7eb&title_color=111111" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=baguldarshan&hide_border=true&area=true&bg_color=ffffff&color=111111&line=111111&point=9ca3af&area_color=e5e7eb&title_color=111111" width="100%" alt="Contribution Graph"/>
+</picture>
 
 </div>
 
@@ -105,18 +145,32 @@ I'm **Darshan Bagul**, a **B.Tech CSE Student** at Pimpri Chinchwad University (
 <div align="center">
 
 <a href="https://leetcode.com/u/baguldarshan111/">
-  <img src="https://leetcard.jacoblin.cool/baguldarshan111?theme=light&ext=heatmap" alt="LeetCode Stats" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/baguldarshan111?theme=dark&ext=heatmap" />
+    <source media="(prefers-color-scheme: light)" srcset="https://leetcard.jacoblin.cool/baguldarshan111?theme=light&ext=heatmap" />
+    <img src="https://leetcard.jacoblin.cool/baguldarshan111?theme=light&ext=heatmap" alt="LeetCode Stats" />
+  </picture>
 </a>
+
+<br/><br/>
+
+<a href="https://leetcode.com/u/baguldarshan111/"><img src="https://img.shields.io/badge/LeetCode-baguldarshan111-111111?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=6B7280" alt="LeetCode"/></a>
+<a href="https://www.codechef.com/users/baguldarshan"><img src="https://img.shields.io/badge/CodeChef-baguldarshan-111111?style=for-the-badge&logo=codechef&logoColor=white&labelColor=6B7280" alt="CodeChef"/></a>
+<a href="https://codolio.com/profile/baguldarshan"><img src="https://img.shields.io/badge/Codolio-411_Questions-111111?style=for-the-badge&logoColor=white&labelColor=6B7280" alt="Codolio"/></a>
+<a href="https://www.hackerrank.com/profile/baguldarshan111"><img src="https://img.shields.io/badge/HackerRank-baguldarshan111-111111?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=6B7280" alt="HackerRank"/></a>
+<a href="https://github.com/baguldarshan"><img src="https://img.shields.io/badge/GitHub-baguldarshan-111111?style=for-the-badge&logo=github&logoColor=white&labelColor=6B7280" alt="GitHub"/></a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Python-%E2%AD%90%E2%AD%90%E2%AD%90-111111?style=flat-square&logo=python&logoColor=white&labelColor=6B7280" alt="HackerRank Python 3 stars"/>
+<img src="https://img.shields.io/badge/C%2B%2B-%E2%AD%90%E2%AD%90-111111?style=flat-square&logo=cplusplus&logoColor=white&labelColor=6B7280" alt="HackerRank C++ 2 stars"/>
+<img src="https://img.shields.io/badge/Java-%E2%AD%90%E2%AD%90-111111?style=flat-square&logo=openjdk&logoColor=white&labelColor=6B7280" alt="HackerRank Java 2 stars"/>
+<img src="https://img.shields.io/badge/Problem_Solving-%E2%AD%90-111111?style=flat-square&logoColor=white&labelColor=6B7280" alt="HackerRank Problem Solving 1 star"/>
+<img src="https://img.shields.io/badge/SQL-%E2%AD%90-111111?style=flat-square&logo=mysql&logoColor=white&labelColor=6B7280" alt="HackerRank SQL 1 star"/>
 
 </div>
 
-| Platform | Profile | Highlights |
-| --- | --- | --- |
-| 🧩 **LeetCode** | [baguldarshan111](https://leetcode.com/u/baguldarshan111/) | DSA practice |
-| 🏁 **CodeChef** | [baguldarshan](https://www.codechef.com/users/baguldarshan) | Competitive programming |
-| 📈 **Codolio** | [baguldarshan](https://codolio.com/profile/baguldarshan) | 411 questions · 145 active days · 31-day max streak · Global rank 11372 · 9 awards |
-| ⭐ **HackerRank** | [baguldarshan111](https://www.hackerrank.com/profile/baguldarshan111) | Python ⭐⭐⭐ · C++ ⭐⭐ · Java ⭐⭐ · Problem Solving ⭐ · SQL ⭐ |
-| 🐙 **GitHub** | [baguldarshan](https://github.com/baguldarshan) | Projects and open-source work |
+📈 **Codolio:** 411 questions · 145 active days · 31-day max streak · Global rank 11372 · 9 awards
 
 **Codolio top topics:** Arrays (51) · Math (21) · Matrix (16) · String (14) · Sorting (14) · Two Pointers (12) · HashMap (12) · Dynamic Programming (10)
 
