@@ -54,9 +54,9 @@ My personal portfolio website, with project case studies, a live visitor dashboa
 
 ## Achievements
 
-- **Smart India Hackathon 2026** — College-level selection (internal hackathon)
-- **First Prize** — Code Hunt 2025 (coding competition)
-- **First Prize** — Best Project Award, First Year Engineering (2025)
+- **First Prize** — Vibeinity Coding Contest 2025
+- **First Prize** — IoT Project Competition (TECHNEON-2K25)
+- **Smart India Internal Hackathon 2026** — College-level selection to represent PCU
 - **25 Coursera certificates** — across AI, cybersecurity, and software engineering
 
 ## Coding Profiles
