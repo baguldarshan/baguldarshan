@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="https://github.com/baguldarshan.png?size=240" width="140" alt="Darshan Bagul" />
 
 ## Hello World, I'm Darshan Bagul
 
